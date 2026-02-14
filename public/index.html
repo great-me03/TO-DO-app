@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Productivity Dashboard Pro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="todo-card">
+            <div class="header">
+                <h1>Productivity Dashboard</h1>
+                <button id="themeToggle">🌙</button>
+            </div>
+
+            <div class="input-section">
+                <input type="text" id="taskInput" placeholder="Add new task...">
+                <input type="date" id="dueDate">
+                <select id="priority">
+                    <option value="high">High</option>
+                    <option value="medium">Medium</option>
+                    <option value="low">Low</option>
+                </select>
+                <button id="addBtn">Add</button>
+            </div>
+
+            <div class="controls">
+                <input type="text" id="search" placeholder="Search task...">
+                <select id="filter">
+                    <option value="all">All</option>
+                    <option value="completed">Completed</option>
+                    <option value="pending">Pending</option>
+                </select>
+            </div>
+
+            <ul id="taskList"></ul>
+
+            <div class="goal-section">
+                <h3>Daily Goal</h3>
+                <input type="number" id="goalInput" placeholder="Set goal">
+                <button id="setGoalBtn">Set Goal</button>
+                <div class="progress-bar">
+                    <div id="progressFill"></div>
+                </div>
+                <p id="progressText"></p>
+            </div>
+        </div>
+
+        <div class="side-panel">
+            <div class="card">
+                <h3>Live News</h3>
+                <ul id="newsList"></ul>
+            </div>
+
+            <div class="card">
+                <h3>Weather</h3>
+                <p id="weather"></p>
+            </div>
+
+            <div class="card">
+                <h3>Stocks</h3>
+                <p id="stock"></p>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-database-compat.js"></script>
+    <script src="script.js"></script>
+
+</body>
+
+</html>
